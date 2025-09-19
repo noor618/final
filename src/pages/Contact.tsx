@@ -55,9 +55,9 @@ const Contact = () => {
       icon: Phone,
       title: "Phone / WhatsApp",
       content: [
-        { number: "+92-123-456-7890" },
-        { number: "+92-987-654-3210" },
-        { number: "+92-555-666-7777" },
+        { number: "+92 355 5198358" },
+        { number: "+92 355 5878408" },
+        { number: "+92 348 8502904" },
       ],
       description: "Tap a number to call or WhatsApp us",
     },

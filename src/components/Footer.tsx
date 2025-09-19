@@ -104,7 +104,7 @@ const Footer = () => {
                   href="tel:+92-123-456-7890"
                   className="text-sm text-primary-foreground/80 hover:text-accent transition-colors"
                 >
-                  +92-123-456-7890
+                  +92 355 5198358
                 </a>
               </div>
               <div className="flex items-start space-x-3">
